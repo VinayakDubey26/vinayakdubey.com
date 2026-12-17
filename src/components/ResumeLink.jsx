@@ -1,15 +1,11 @@
-// Placeholder resume download. Replace the href with the real asset path
-// (e.g. "/resume.pdf") and remove the onClick guard once the resume is ready.
 const ResumeLink = ({ layout = "icon", className = "" }) => {
-  const handleClick = (e) => e.preventDefault();
-
   if (layout === "row") {
     return (
       <a
-        href="#"
-        onClick={handleClick}
-        aria-label="Download resume (coming soon)"
-        title="Resume coming soon"
+        href="/resume.pdf"
+        download="Vinayak-Dubey-Resume.pdf"
+        aria-label="Download résumé PDF"
+        title="Download résumé PDF"
         className={`group flex items-center gap-4 rounded-xl border border-white/10 bg-white/4 px-4 py-3 transition-all duration-200 hover:border-white/25 hover:bg-white/8 ${className}`}
       >
         <span className="flex items-center gap-2.5 text-sm font-semibold text-white/80 group-hover:text-white">
@@ -20,7 +16,7 @@ const ResumeLink = ({ layout = "icon", className = "" }) => {
           Résumé
         </span>
         <span className="hidden text-xs text-white/35 sm:block">
-          Download PDF (coming soon)
+          Download PDF
         </span>
         <span className="ml-auto text-white/35 transition-transform duration-200 group-hover:translate-y-0.5 group-hover:text-white/70">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -33,10 +29,10 @@ const ResumeLink = ({ layout = "icon", className = "" }) => {
 
   return (
     <a
-      href="#"
-      onClick={handleClick}
-      aria-label="Download resume (coming soon)"
-      title="Resume coming soon"
+      href="/resume.pdf"
+      download="Vinayak-Dubey-Resume.pdf"
+      aria-label="Download résumé PDF"
+      title="Download résumé PDF"
       className={`flex h-[44px] w-[44px] md:h-[54px] md:w-[54px] flex-none items-center justify-center rounded-full border border-[#111111]/25 text-[#111111] transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.08] active:scale-[0.96] ${className}`}
       style={{
         background: "rgba(255,255,255,0.6)",

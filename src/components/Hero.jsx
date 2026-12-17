@@ -58,7 +58,7 @@ const Hero = () => {
             I build business software, ecommerce platforms, and operational systems from concept to deployment.
           </p>
           <div className="mt-6 md:mt-10 flex flex-wrap gap-3">
-            <span className="hero-cta"><Button href="#">Download Resume</Button></span>
+            <span className="hero-cta"><Button href="/resume.pdf" download="Vinayak-Dubey-Resume.pdf">Download Resume</Button></span>
             <span className="hero-cta"><Button href="#" variant="secondary">WhatsApp</Button></span>
           </div>
         </div>
