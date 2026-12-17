@@ -22,6 +22,14 @@ const SOCIALS = [
   },
 ];
 
+const ResumeIcon = () => (
+  <svg className="hero-resume__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+    <path d="M7 3.5h7l3 3V20.5H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z" />
+    <path d="M14 3.5v4h3M9 12h6M9 15.5h4" />
+    <path d="M19 14v5m0 0-2-2m2 2 2-2" />
+  </svg>
+);
+
 const EditorialHero = ({ theme, onToggleTheme, themeToggleRef, themeTransitioning }) => {
   const [ready, setReady] = useState(false);
 
@@ -38,7 +46,7 @@ const EditorialHero = ({ theme, onToggleTheme, themeToggleRef, themeTransitionin
         <h1 id="hero-heading" className="hero-title reveal-item"><span className="hero-title__line"><span>Vinayak Dubey.</span></span></h1>
         <p className="hero-tagline reveal-item">I build software<br /><em>that means business.</em></p>
         <p className="hero-intro reveal-item">I&apos;m Vinayak Dubey — a full-stack developer building custom business applications, ecommerce platforms, AI-powered tools, and operational systems.</p>
-        <div className="hero-foot reveal-item"><div className="hero-socials" aria-label="Social links">{SOCIALS.map((social) => <a className={`hero-socials__link hero-socials__link--${social.tone}`} key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" aria-label={social.label} title={social.label}><svg className="hero-socials__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={social.iconPath} /></svg></a>)}</div><a className="scroll-cue" href="#work">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+        <div className="hero-foot reveal-item"><div className="hero-socials" aria-label="Social and resume links">{SOCIALS.map((social) => <a className={`hero-socials__link hero-socials__link--${social.tone}`} key={social.label} href={social.href} target="_blank" rel="noopener noreferrer" aria-label={social.label} title={social.label}><svg className="hero-socials__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d={social.iconPath} /></svg></a>)}<a className="hero-resume" href="/resume.pdf" download="Vinayak-Dubey-Resume.pdf" aria-label="Download résumé PDF" title="Download résumé PDF"><ResumeIcon /></a></div><a className="scroll-cue" href="#work">Scroll to explore <span aria-hidden="true">↓</span></a></div>
         <ThemeToggle theme={theme} onToggle={onToggleTheme} buttonRef={themeToggleRef} disabled={themeTransitioning} />
       </div>
     </section>

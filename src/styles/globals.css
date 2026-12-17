@@ -140,6 +140,9 @@ section[id] { scroll-margin-top: 1.5rem; }
 .hero-socials__link--github { --social-color: #181717; }
 .hero-socials__link--linkedin { --social-color: #0a66c2; }
 .hero-socials__link--whatsapp { --social-color: #25d366; }
+.hero-socials a.hero-resume { border: 1px solid var(--line); border-radius: 50%; background: var(--surface-elevated); color: var(--coral-dark); transition: color 180ms ease, background 220ms ease, border-color 220ms ease, transform 220ms var(--ease); }
+.hero-socials a.hero-resume:hover, .hero-socials a.hero-resume:focus-visible { border-color: var(--coral); background: var(--paper-strong); color: var(--coral-dark); transform: translateY(-2px); }
+.hero-resume__icon { width: 1.45rem; height: 1.45rem; }
 .scroll-cue { display: inline-flex; align-items: center; gap: 0.7rem; }
 .scroll-cue span { color: var(--cobalt); font-size: 1rem; }
 .theme-toggle { position: absolute; z-index: 2; top: -0.6rem; right: 0; display: grid; width: 2.75rem; height: 2.75rem; place-items: center; padding: 0; border: 1px solid var(--toggle-border); border-radius: 50%; background: var(--toggle-bg); color: var(--toggle-icon); cursor: pointer; transition: background 220ms ease, border-color 220ms ease, color 220ms ease, transform 220ms var(--ease); }
